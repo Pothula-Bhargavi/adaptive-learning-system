@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">Adaptive Learning System</div>
+
+<div class="container">
+    <div class="card">
+        <h2>Quiz Page</h2>
+
+        <p><strong>Question Number:</strong> <span th:text="${questionNumber}"></span> / 5</p>
+
+        <p th:if="${message}" th:text="${message}" class="message-info"></p>
+
+        <div th:if="${question != null}">
+            <h3 th:text="${question.questionText}">Question text</h3>
+
+            <form action="/quiz" method="post">
+                <input type="hidden" name="questionId" th:value="${question.id}">
+
+                <div class="option-box">
+                    <input type="radio" name="answer" th:value="${question.optionA}">
+                    <span th:text="${question.optionA}"></span>
+                </div>
+
+                <div class="option-box">
+                    <input type="radio" name="answer" th:value="${question.optionB}">
+                    <span th:text="${question.optionB}"></span>
+                </div>
+
+                <div class="option-box">
+                    <input type="radio" name="answer" th:value="${question.optionC}">
+                    <span th:text="${question.optionC}"></span>
+                </div>
+
+                <div class="option-box">
+                    <input type="radio" name="answer" th:value="${question.optionD}">
+                    <span th:text="${question.optionD}"></span>
+                </div>
+
+                <button type="submit">Submit Answer</button>
+            </form>
+        </div>
+
+        <div th:if="${question == null}">
+            <p>No more questions found.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

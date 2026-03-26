@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">Adaptive Learning System</div>
+
+<div class="container">
+    <div class="card">
+        <h2>Quiz Result</h2>
+
+        <p><strong>Correct Answers:</strong> <span th:text="${score}"></span></p>
+        <p><strong>Wrong Answers:</strong> <span th:text="${wrong}"></span></p>
+        <p><strong>Skipped Questions:</strong> <span th:text="${skipped}"></span></p>
+        <p><strong>Final Level:</strong> <span th:text="${level}"></span></p>
+
+        <div class="actions">
+            <a href="/dashboard">Go to Dashboard</a>
+            <a href="/quiz">Try Again</a>
+            <a href="/history">View History</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

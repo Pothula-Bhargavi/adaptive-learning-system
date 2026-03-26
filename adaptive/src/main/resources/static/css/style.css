@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+
+.navbar {
+    background: #1e3a8a;
+    color: white;
+    padding: 15px 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    margin-bottom: 25px;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+p {
+    line-height: 1.6;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.actions a {
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+.message-success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.message-error {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.message-info {
+    color: #1d4ed8;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.option-box {
+    background: #f8fafc;
+    border: 1px solid #dbeafe;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+table th {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+table td {
+    border: 1px solid #d1d5db;
+    padding: 12px;
+    text-align: center;
+}
+
+.footer-links {
+    margin-top: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #475569;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Quiz History</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">Adaptive Learning System</div>
+
+<div class="container">
+    <div class="card">
+        <h2>Quiz History</h2>
+
+        <table>
+            <tr>
+                <th>Student Name</th>
+                <th>Score</th>
+                <th>Wrong Answers</th>
+                <th>Skipped Questions</th>
+                <th>Level</th>
+            </tr>
+
+            <tr th:each="r : ${results}">
+                <td th:text="${r.studentName}"></td>
+                <td th:text="${r.score}"></td>
+                <td th:text="${r.wrongAnswers}"></td>
+                <td th:text="${r.skippedQuestions}"></td>
+                <td th:text="${r.level}"></td>
+            </tr>
+        </table>
+
+        <div class="footer-links">
+            <a href="/dashboard">Back to Dashboard</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
